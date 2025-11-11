@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Maratona de Programação FIPP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Maratona de Programação</h1>
+            <h2>Faculdade de Informática - FIPP</h2>
+        </header>
+
+        <form id="cadastroForm" onsubmit="mostrarMensagem(event)">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                
+                <!-- Text input -->
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                </div>
+
+                <!-- HTML5 input type: email (with pattern attribute) -->
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                </div>
+
+                <!-- HTML5 input type: tel -->
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" pattern="[0-9()\\s-]+" required>
+                </div>
+
+                <!-- HTML5 input type: date -->
+                <div class="form-group">
+                    <label for="dataNascimento">Data de Nascimento:</label>
+                    <input type="date" id="dataNascimento" name="dataNascimento" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados Acadêmicos</legend>
+                
+                <!-- Text input -->
+                <div class="form-group">
+                    <label for="instituicao">Instituição de Ensino:</label>
+                    <input type="text" id="instituicao" name="instituicao" placeholder="Nome da sua instituição" required>
+                </div>
+
+                <!-- Select -->
+                <div class="form-group">
+                    <label for="curso">Curso:</label>
+                    <select id="curso" name="curso" required>
+                        <option value="">Selecione seu curso</option>
+                        <option value="ciencia-computacao">Ciência da Computação</option>
+                        <option value="sistemas-informacao">Sistemas de Informação</option>
+                        <option value="engenharia-software">Engenharia de Software</option>
+                        <option value="analise-desenvolvimento">Análise e Desenvolvimento de Sistemas</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <!-- HTML5 input type: number (with min and max attributes) -->
+                <div class="form-group">
+                    <label for="semestre">Semestre Atual:</label>
+                    <input type="number" id="semestre" name="semestre" min="1" max="10" placeholder="1-10" required>
+                </div>
+
+                <!-- Radio buttons -->
+                <div class="form-group">
+                    <label>Nível de Experiência em Programação:</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="experiencia" value="iniciante" required>
+                            Iniciante
+                        </label>
+                        <label>
+                            <input type="radio" name="experiencia" value="intermediario">
+                            Intermediário
+                        </label>
+                        <label>
+                            <input type="radio" name="experiencia" value="avancado">
+                            Avançado
+                        </label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências e Informações Adicionais</legend>
+                
+                <!-- Checkbox -->
+                <div class="form-group">
+                    <label>Linguagens de Programação que você domina:</label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="linguagens" value="python">
+                            Python
+                        </label>
+                        <label>
+                            <input type="checkbox" name="linguagens" value="java">
+                            Java
+                        </label>
+                        <label>
+                            <input type="checkbox" name="linguagens" value="cpp">
+                            C++
+                        </label>
+                        <label>
+                            <input type="checkbox" name="linguagens" value="javascript">
+                            JavaScript
+                        </label>
+                        <label>
+                            <input type="checkbox" name="linguagens" value="csharp">
+                            C#
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Textarea -->
+                <div class="form-group">
+                    <label for="motivacao">Por que você quer participar da maratona?</label>
+                    <textarea id="motivacao" name="motivacao" rows="5" placeholder="Conte-nos sua motivação..." required></textarea>
+                </div>
+
+                <!-- Checkbox for terms -->
+                <div class="form-group">
+                    <label class="checkbox-single">
+                        <input type="checkbox" name="termos" required>
+                        Concordo com os termos e condições da maratona
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- Submit button -->
+            <div class="form-group">
+                <button type="submit" class="btn-submit">Enviar Cadastro</button>
+            </div>
+        </form>
+
+        <!-- Success message (hidden by default) -->
+        <div id="mensagemSucesso" class="mensagem-sucesso" style="display: none;">
+            <h3>✓ Cadastro realizado com sucesso!!!</h3>
+            <p>Obrigado por se inscrever na Maratona de Programação da FIPP!</p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarMensagem(event) {
+            event.preventDefault();
+            
+            // Hide the form
+            document.getElementById('cadastroForm').style.display = 'none';
+            
+            // Show success message
+            document.getElementById('mensagemSucesso').style.display = 'block';
+            
+            return false;
+        }
+    </script>
+</body>
+</html>
