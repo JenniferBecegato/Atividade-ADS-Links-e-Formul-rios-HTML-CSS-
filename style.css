@@ -1,0 +1,264 @@
+ body{
+    font-family:'Times New Roman', Times, serif
+
+ }
+
+ *{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+.background-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.6;
+}
+
+#Unoeste{
+padding: 0;
+background-color: #049344;
+width: 100%;
+position: relative;
+}
+.logo-fipp{
+   width: 280px;
+   height: 110px;
+   margin-top: 20px;
+   margin-left: 50px;
+   
+}
+
+.link{
+   color: white;
+   font-size: 20px;
+   margin-left: 8px;
+   
+}
+.logo-unoeste{
+   width: 170px;
+   height: 115px;
+   position: absolute;
+   top: 20px;
+   right: 50px;
+   
+}
+
+#Cadastro{
+    display: block;
+    margin: -50px auto 0 auto;
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 800px;
+    height: 680px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 10;
+    background-color: white;
+    
+}
+h1{
+    color: #049344;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    font-size: 36px;
+    
+}
+p{
+    text-align: center;
+    padding-bottom: 40px;
+    font-size: 20px;
+    color: #555555;
+}
+.Nome{
+    margin-left: 40px;  
+    font-size: 20px;
+}
+.tnome{
+    padding-left: 8px;
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 420px;
+}
+.Ra{
+    margin-left: 8px;
+    font-size: 18px;
+}
+.tra{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 180px;
+    padding-left: 8px;
+}
+.sexo{
+    margin-left: 40px;
+    margin-right: 10px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+.feminino{
+    font-size: 18px;
+    margin-top: 30px;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+.masculino{
+    font-size: 18px;
+    margin-top: 30px;
+    margin-left: 5px;
+}
+
+.data-nascimento{
+    font-size: 18px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.data{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 180px;
+    padding-left: 8px;
+    margin-top: 30px;
+}
+
+.cpf{
+    margin-left: 40px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.tcpf{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 250px;
+    padding-left: 8px;
+}
+
+.Email{
+    margin-left: 40px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+.temail{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 450px;
+    padding-left: 8px;
+    margin-top: 30px;
+}
+
+.Telefone{
+    margin-left: 40px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+.ttelefone{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 180px;
+    padding-left: 8px;
+    margin-top: 30px;
+}
+.Curso{
+    margin-left: 40px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+.tcurso{
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 35px;
+    width: 370px;
+    padding-left: 8px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}    
+
+.termo{
+    margin-left: 20px;
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.ttermo {
+    border: gray 1px solid;
+    font-size: 18px;
+    border-radius: 8px;
+    height: 27px;
+    width: 80px;
+    padding-left: 8px;
+    padding-right: 2px;
+}
+
+.perguntaPCD{
+    margin-right: 10px;
+    margin-left: 40px;
+    font-size: 20px;
+    margin-top: 50px;
+    
+    
+}
+.sim{
+    font-size: 18px;
+    margin-right: 10px;
+    margin-left: 5px;
+    
+}
+.nao{
+    font-size: 18px;
+    margin-left: 5px;
+    
+}
+
+.respostaSIM{
+    margin-left: 40px;
+    font-size: 20px;
+}
+.descricao{
+    margin-top: 30px;
+    font-size: 18px;
+    width: 480px;
+    height: 10px;
+    min-height: 30px;
+    border: gray 1px solid;
+    border-radius: 8px;
+    padding: 8px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+#btn-cadastrar {
+    display: block;
+    margin: 50px auto 20px auto;
+    background-color: #049344;
+    color: white;
+    width: 200px;
+    font-size: 26px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#btn-cadastrar:hover {
+    background-color: #06c746;
+}

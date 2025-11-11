@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Maratona de Programação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <img class="background-image"
+            src="assent/uma-equipe-de-negocios-diversificada-e-um-icone-de-rede-de-sucesso_665346-136077.png"
+            alt="imagem de fundo conexão de pessoas">
+        <div id="Unoeste"><img class="logo-fipp" src="assent/logo-fipp.png" alt="logo da FIPP">
+            <span>
+                <img class="logo-unoeste" src="assent/unoeste-logo.jpg" alt="logo da unoeste">
+                <a href="https://portaldesenvolvedor.com/html/novos-elementos-do-html5/" target="_blank" class="link">Link</a>
+            </span>
+        </div>
+        <div id="Cadastro">
+            <h1>Cadastro Infoeste 2025</h1>
+            <p>37°Semana de computação e informática da FIPP/Unoeste</p>
+            <form>
+                <label class="Nome">Nome:</label>
+                <input type="text" class="tnome" placeholder="Digite seu nome completo" required />
+
+                <label class="Ra">R.A:</label>
+                <input type="text" class="tra" required /><br>
+
+                <label class="sexo">Sexo:</label>
+                <input type="radio" name="FM"><label class="feminino">Feminino</label>
+                <input type="radio" name="FM"><label class="masculino">Masculino</label>
+
+                <label class="data-nascimento">Data de Nascimento:</label>
+                <input type="date" class="data" name="data-nascimento"><br>
+
+                <label class="cpf">CPF:</label>
+                <input type="text" class="tcpf" pattern="[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}"
+                    placeholder="000.000.000-00" inputmode="numeric" maxlength="14" required />
+
+                <label class="Telefone">Telefone:</label>
+                <input type="tel" class="ttelefone" pattern="\(\d{2}\)\s\d{5}-\d{4}" placeholder="(00) 00000-0000"
+                    inputmode="tel" maxlength="15" /><br>
+
+                <label class="Email">E-mail:</label>
+                <input type="email" class="temail" required /><br>
+
+                <label class="Curso">Curso:</label>
+                <select class="tcurso" required>
+                    <option></option>
+                    <option>Sistema de Informação</option>
+                    <option>Ciências da computação</option>
+                    <option>Análise e Desenvolvimento de Sistemas</option>
+                </select>
+
+                <label class="termo">Termo:</label>
+                <input type="number" min="1" max="10" class="ttermo" required /><br>
+
+                <label class="perguntaPCD">Possui algum tipo de deficiência?</label>
+                <input type="radio" name="PCD" /><label class="sim">Sim</label>
+                <input type="radio" name="PCD" /><label class="nao">Não</label><br>
+
+                <label class="respostaSIM">Se a resposta for sim, qual?</label>
+                <input type="text" class="descricao" maxlength="65" rows="2" wrap="soft" />
+
+                <button type="submit" id="btn-cadastrar" value="Cadastrar"
+                    onclick="if(form.checkValidity()) alert('Cadastro realizado com sucesso!')">Cadastrar</button>
+
+            </form>
+        </div>
+
+
+    </main>
+</body>
+
+</html>
